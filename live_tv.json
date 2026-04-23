@@ -1,0 +1,35 @@
+{
+  "categories": [
+    {
+      "title": "Canais | ESPN",
+      "items": [
+        {
+          "id": "ch_0_4152",
+          "name": "ESPN 2 FHD",
+          "image": "https://logos.imperioapps.top/ESPN_2.png",
+          "streamUrl": "http://172.110.219.252:80/883847538673/483617679187/108838.ts",
+          "type": "live"
+        },
+        {
+          "id": "ch_1_3558",
+          "name": "ESPN 2 HD",
+          "image": "https://logos.imperioapps.top/ESPN_2.png",
+          "streamUrl": "http://172.110.219.252:80/883847538673/483617679187/108839.ts",
+          "type": "live"
+        }
+      ]
+    },
+    {
+      "title": "JOGOS DO DIA",
+      "items": [
+        {
+          "id": "ch_0_4220",
+          "name": "Bahia x Remo 19:00 (1)",
+          "image": "https://i.imgur.com/Ci1Fq9i.png",
+          "streamUrl": "http://172.110.219.252:80/883847538673/483617679187/5143780.ts",
+          "type": "live"
+        }
+      ]
+    }
+  ]
+}

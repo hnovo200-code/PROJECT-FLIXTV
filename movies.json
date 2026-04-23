@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {
+      "title": "Lançamentos",
+      "items": [
+        {
+          "id": "movie_1",
+          "name": "Filme de Exemplo 1",
+          "image": "https://via.placeholder.com/300x450.png?text=Filme+1",
+          "streamUrl": "http://exemplo.com/filme1.mp4",
+          "summary": "Descrição do filme de exemplo 1.",
+          "type": "movies"
+        },
+        {
+          "id": "movie_2",
+          "name": "Filme de Exemplo 2",
+          "image": "https://via.placeholder.com/300x450.png?text=Filme+2",
+          "streamUrl": "http://exemplo.com/filme2.mp4",
+          "summary": "Descrição do filme de exemplo 2.",
+          "type": "movies"
+        }
+      ]
+    }
+  ]
+}
